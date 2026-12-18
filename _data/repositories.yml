@@ -2,4 +2,11 @@ github_users:
   - hadikmi
 
 github_repos:
-  - hadikmi/hadikarimi.github.io
+  - hadikmi/neuralhydrology
+  - hadikmi/bias-correction-wetday-qdm
+  - hadikmi/Known-predictability-testbed
+  - hadikmi/ams_return_levels_lmoments
+  - hadikmi/Colorado_ZCTA_Heat_Health_Risk_GNN
+  - hadikmi/unetpp-segmentation
+  - hadikmi/generative-ai-for-beginners
+  - hadikmi/hadikmi.github.io
