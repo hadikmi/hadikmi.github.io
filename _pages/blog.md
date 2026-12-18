@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: blog
@@ -9,9 +10,40 @@ nav_order: 2
 
 # Research Updates and Activities
 
-This page highlights selected research updates, professional activities, conference participation, publications, and posts related to my work in remote sensing, hydrology, climate extremes, and AI-based environmental modeling.
+This page highlights selected research updates, professional activities, conference participation, publications, and posts related to my work in Earth observation, hydrology, hydroclimate extremes, remote sensing, and AI-based Earth system modeling.
 
 ## Latest Activity
+
+<div class="card hoverable" style="margin-top: 1.5rem; margin-bottom: 2rem; padding: 1.2rem; max-width: 760px;">
+
+  <h2 style="margin-bottom: 0.3rem;">Latest Research Update</h2>
+
+  <p style="color: #777; margin-bottom: 0.5rem;">
+    <i class="fa-solid fa-calendar"></i> December 2026
+  </p>
+
+  <p style="color: #777; margin-bottom: 1rem;">
+    #research &nbsp; #linkedin &nbsp; #professional-activity
+  </p>
+
+  <div style="margin-top: 1.5rem;">
+    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7537642398550765568?collapsed=1"
+            height="626"
+            width="504"
+            style="max-width: 100%;"
+            frameborder="0"
+            allowfullscreen=""
+            title="Embedded LinkedIn research update">
+    </iframe>
+  </div>
+
+  <p style="margin-top: 1rem;">
+    <a href="https://lnkd.in/p/gqCs4sTt" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-linkedin"></i> View original post on LinkedIn
+    </a>
+  </p>
+
+</div>
 
 <div class="card hoverable" style="margin-top: 1.5rem; margin-bottom: 2rem; padding: 1.2rem; max-width: 760px;">
 
@@ -35,10 +67,17 @@ This page highlights selected research updates, professional activities, confere
     <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7479615963928350720?collapsed=1"
             height="628"
             width="504"
+            style="max-width: 100%;"
             frameborder="0"
             allowfullscreen=""
-            title="Embedded LinkedIn post">
+            title="Embedded LinkedIn HeatHack post">
     </iframe>
   </div>
+
+  <p style="margin-top: 1rem;">
+    <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7479615963928350720/" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-linkedin"></i> View original post on LinkedIn
+    </a>
+  </p>
 
 </div>
